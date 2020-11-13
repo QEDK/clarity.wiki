@@ -1,4 +1,3 @@
-## Getting Started
 The `ml` directory is intended to be imported as an entire module (hence the `__init__.py`). To get started with making predictions, it's simple!
 
 ```bash
