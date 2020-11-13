@@ -1,1 +1,0 @@
-Backend for this project has been coded with fastAPI and Postgresql has been used for the database.
