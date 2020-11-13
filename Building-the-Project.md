@@ -1,1 +1,7 @@
-## This project will say how to build your project locally 
+## Getting Started 
+
+First of all clone the repository using the following the command 
+
+```bash
+git clone git@github.com:QEDK/clarity.git
+```
