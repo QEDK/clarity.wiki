@@ -67,3 +67,4 @@ $ uvicorn main:app --reload
 ```
 
 The server will start running at http://localhost:8000
+For testing the REST API with swagger UI open http://localhost:8000/docs in your browser
