@@ -1,0 +1,1 @@
+# Contains all the information about the ML model we have created for the project
