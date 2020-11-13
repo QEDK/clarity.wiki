@@ -1,10 +1,8 @@
-Welcome to the **clarity**, For the clarity of our mind. 
-
-This wiki will serve the purpose not only for users using this project, but also for the developers aspiring to contribute and make this project even better. 
+This wiki will provide comprehensive information for not only users of this project but the the developers aspiring to contribute as well.
 
 ## Quick Navigation 
-* About the Project 
-* How to use Ckarity 
+* About the project 
+* How to use clarity 
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
 * Technical specification of Frontend  
 * [Technical specification of Backend](https://github.com/QEDK/clarity/wiki/Backend)  
