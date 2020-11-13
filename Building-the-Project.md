@@ -37,6 +37,24 @@ The server will start running at http://localhost:3000
 
 #### Running the backend
 
+##### Setup the database locally
+
+Install postgresql and create a database named `fastapidbname` with the user name `postgres` and give your desired password
+
+You can change the following line in `backend/main.py` with your password.
+
+```python
+db_password = urllib.parse.quote_plus(str(os.environ.get("db_password", "<enter your password here>")))
+```
+
+If you want to create the database with your own creadentials, edit the following line in `backend/main.py`
+
+```python
+db_name = os.environ.get("db_name", "<enter your database name>")
+db_username = urllib.parse.quote_plus(str(os.environ.get("db_username", "<enter your database username>")))
+db_password = urllib.parse.quote_plus(str(os.environ.get("db_password", "<enter your database password>")))
+```
+
 In a new terminal we will run the fastAPI server. Before that create a virtual environment and install all the requirements.
 
 ```bash
