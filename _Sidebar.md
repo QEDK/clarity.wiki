@@ -10,5 +10,5 @@
 * Frontend of the Project 
 * [Backend of the Project](https://github.com/QEDK/clarity/wiki/Backend) 
 * Machine Learning
-  * [Getting Started](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Getting-Started) 
+  * [Getting started](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Getting-started) 
   * [Making predictions](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Making-predictions)
