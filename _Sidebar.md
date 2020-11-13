@@ -17,5 +17,4 @@
     * [Retraining](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model-Retraining)
   * [Advanced features](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Advanced-features)
 * [Style guidelines](https://github.com/QEDK/clarity/wiki/Style-guidelines)
-
 * [GNU Free Documentation License](https://github.com/QEDK/clarity/wiki/GNU-Free-Documentation-License)
