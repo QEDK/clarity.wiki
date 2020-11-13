@@ -60,6 +60,7 @@ In a new terminal we will run the fastAPI server. Before that create a virtual e
 ```bash
 $ cd clarity
 $ python3 -m venv env
+$ source env/bin/activate
 $ cd backend
 $ pip install -r requirements.txt
 $ uvicorn main:app --reload
