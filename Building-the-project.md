@@ -1,15 +1,12 @@
-## Getting Started
+**The following steps will let you build the project locally**:
 
-**The following steps will let you build the project locally**
-
-First of all clone the repository using the following the command
-
+First of all clone the repository using the following the command:
 ```bash
 $ git clone git@github.com:QEDK/clarity.git
+$ cd clarity
 ```
 
-Once you have cloned the repository ensure you have `python3` and `node` installed in your local machine
-
+Once you have cloned the repository, ensure you have `python3` and `node` installed in your local machine:
 ```bash
 $ python3 --version
 $ Python 3.8.5 # or similar
@@ -19,13 +16,12 @@ $ npm --version
 $ 6.13.4       # or similar
 ```
 
-If you are not getting similar output, you can follow the [Official Python Documentation](https://www.python.org/doc/) or [Download Node here](https://nodejs.org/en/)
+If you are not getting similar output, you can follow the official [Python](https://www.python.org/doc) and [Node](https://nodejs.org/en) documentation.
 
 Now we will run the frontend and backend of the project as separate entitites.
 
 #### Running the frontend
-
-First move into the frontend directory then install all dependencies start the react server.
+First, move into the frontend directory then install all dependencies to start the React server.
 
 ```bash
 $ cd clarity/frontend
