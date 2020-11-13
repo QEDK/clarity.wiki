@@ -4,6 +4,7 @@ This wiki will serve the purpose not only for users using this project, but also
 
 ## Quick Navigation 
 * About the Project 
-* The Frontend of this Project 
-* The Backend of this Project 
+* Building the Project
+* Technical specification of Frontend  
+* Technical specification of Backend  
 * About the Machine Learning Model 
