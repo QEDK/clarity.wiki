@@ -12,3 +12,7 @@
 * Machine Learning
   * [Getting started](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Getting-started) 
   * [Making predictions](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Making-predictions)
+  * [Model](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model)
+    * [Architecture](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model-Architecture)
+    * [Retraining](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model-Retraining)
+
