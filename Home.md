@@ -4,6 +4,7 @@ This wiki will serve the purpose not only for users using this project, but also
 
 ## Quick Navigation 
 * About the Project 
+* How to use Ckarity 
 * Building the Project
 * Technical specification of Frontend  
 * Technical specification of Backend  
