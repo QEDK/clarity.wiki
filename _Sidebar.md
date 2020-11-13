@@ -1,10 +1,10 @@
-## Overview
+### Overview
 
 * About Clarity 
 * How to use Clarity 
 * Features 
 
-## For Developers and Contributors 
+### For Developers and Contributors 
 
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
 * Frontend of the Project 
