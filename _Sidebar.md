@@ -15,5 +15,5 @@
   * [Model](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model)
     * [Architecture](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model-Architecture)
     * [Retraining](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Model-Retraining)
-  * [Advanced features](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Advanced Features)
+  * [Advanced features](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Advanced-features)
 
