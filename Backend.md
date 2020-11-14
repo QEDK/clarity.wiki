@@ -9,6 +9,7 @@ $ source env/bin/activate
 $ pip3 install -r requirements.txt
 $ uvicorn main:app --reload 
 ```
+The server will start running at `localhost:8000` and you can access the swagger UI(for testing the REST API) in the address `http://localhost:8000/docs` 
 
 #### About
 
