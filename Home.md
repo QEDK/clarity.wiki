@@ -3,6 +3,7 @@ This wiki will provide comprehensive information for not only users of this proj
 ## Quick Navigation 
 * About the project 
 * How to use clarity 
+* [Features of our Project](https://github.com/QEDK/clarity/wiki/Features)
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
 * [Technical specification of Frontend](https://github.com/QEDK/clarity/wiki/Frontend)  
 * [Technical specification of Backend](https://github.com/QEDK/clarity/wiki/Backend)  
