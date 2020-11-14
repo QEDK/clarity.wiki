@@ -17,3 +17,6 @@ The frontend has been developed to achieve the following goals:
 
 #### Screenshots 
 ![img](https://i.imgur.com/sZgK102.png)
+![img](https://i.imgur.com/5bEMSKb.png)
+![img](https://i.imgur.com/UmSkA2T.png)
+![img](https://i.imgur.com/NHoE5jn.png)
