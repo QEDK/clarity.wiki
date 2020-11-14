@@ -2,7 +2,7 @@
 
 * About Clarity 
 * How to use Clarity 
-* Features 
+* [Features](https://github.com/QEDK/clarity/wiki/Features) 
 
 ### For developers and contributors 
 
