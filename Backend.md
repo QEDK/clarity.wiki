@@ -1,5 +1,15 @@
 # FastAPI Backend
 
+#### Starting the back-end server 
+
+```bash
+$ git clone git@github.com:QEDK/clarity.git
+$ cd clarity/backend
+$ source env/bin/activate
+$ pip3 install -r requirements.txt
+$ uvicorn main:app --reload 
+```
+
 #### About
 
 The REST API is developed using FastAPI keeping in view, the execution speed and speedy development by the framework. FastAPI integrate well with machine learning models and by using asynchronous code execution we can increase the over all performance of our back-end. 
