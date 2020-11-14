@@ -13,7 +13,7 @@ The server will start running at `localhost:8000` and you can access the swagger
 
 #### About
 
-The REST API is developed using FastAPI keeping in view, the execution speed and speedy development by the framework. FastAPI integrate well with machine learning models and by using asynchronous code execution we can increase the over all performance of our back-end. 
+The REST API is developed using FastAPI(with postgresql as our database) keeping in view, the execution speed and speedy development by the framework. FastAPI integrate well with machine learning models and by using asynchronous code execution we can increase the over all performance of our back-end. 
 The REST API is designed for the purpose of uploading new user-journals and returning list of user journal for a particular email and unique URL
 
 The database is designed such that for every unique email, we will have a 36 character long unique URL. For sharing their journals and for knowing about their previous emotions a doctor or therapist can use this URL.
