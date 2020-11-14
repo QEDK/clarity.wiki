@@ -16,4 +16,4 @@ The frontend has been developed to achieve the following goals:
 2. Let the user know about the sentiment analysis of all his journals by presenting the outputs of the ML model  
 
 #### Screenshots 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/CI7RzMF" data-context="false" ><a href="//imgur.com/a/CI7RzMF"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://imgur.com/a/CI7RzMF)
