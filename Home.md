@@ -4,6 +4,6 @@ This wiki will provide comprehensive information for not only users of this proj
 * About the project 
 * How to use clarity 
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
-* Technical specification of Frontend  
+* [Technical specification of Frontend](https://github.com/QEDK/clarity/wiki/Frontend)  
 * [Technical specification of Backend](https://github.com/QEDK/clarity/wiki/Backend)  
 * [About the Machine Learning Model](https://github.com/QEDK/clarity/wiki/Machine-Learning-Model) 
