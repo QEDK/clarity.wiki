@@ -7,7 +7,7 @@
 ### For developers and contributors 
 
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
-* Frontend of the Project 
+* [Frontend of the Project](https://github.com/QEDK/clarity/wiki/Frontend) 
 * [Backend of the Project](https://github.com/QEDK/clarity/wiki/Backend) 
 * Machine Learning
   * [Getting started](https://github.com/QEDK/clarity/wiki/Machine-Learning:-Getting-started) 
