@@ -1,6 +1,6 @@
 ### Overview
 
-* About Clarity 
+* [About Clarity](https://github.com/QEDK/clarity/wiki/About-Clarity) 
 * How to use Clarity 
 * [Features](https://github.com/QEDK/clarity/wiki/Features) 
 
