@@ -1,7 +1,7 @@
 This wiki will provide comprehensive information for not only users of this project but the the developers aspiring to contribute as well.
 
 ## Quick Navigation 
-* About the project 
+* [About the project](https://github.com/QEDK/clarity/wiki/About-Clarity) 
 * How to use clarity 
 * [Features of our Project](https://github.com/QEDK/clarity/wiki/Features)
 * [Building the Project](https://github.com/QEDK/clarity/wiki/Building-the-Project)
