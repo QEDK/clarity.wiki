@@ -7,6 +7,6 @@ It's simple! Follow these steps:
 5. Want to know about your state of your mind few days back? Don't worry we will show you.
 6. Want to share it with someone else or your therapist? We have that too!
 
-Where can I use it ? 
+### Where can I use it ? 
 
-Find us on ![https://clarity-frontend.herokuapp.com/](https://clarity-frontend.herokuapp.com/)
+Find us on [https://clarity-frontend.herokuapp.com/](https://clarity-frontend.herokuapp.com/)
