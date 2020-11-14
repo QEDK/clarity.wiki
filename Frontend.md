@@ -1,1 +1,0 @@
-# Contains all the information about the front-end of clarity 
