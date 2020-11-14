@@ -16,3 +16,4 @@ The frontend has been developed to achieve the following goals:
 2. Let the user know about the sentiment analysis of all his journals by presenting the outputs of the ML model  
 
 #### Screenshots 
+![](https://imgur.com/wvY0ixO)
